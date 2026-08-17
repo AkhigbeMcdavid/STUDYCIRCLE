@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | StudyCircle</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">StudyCircle</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu">Menu</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="browse.html">Browse Groups</a>
+        <a href="login.html">Login</a>
+        <a class="active nav-button" href="register.html">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-card wide-auth-card">
+      <p class="eyebrow">Create account</p>
+      <h1>Register</h1>
+      <form class="auth-form" id="registerForm" novalidate>
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" name="fullName" type="text" placeholder="Your full name" required>
+          <small class="error-message"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="registerEmail">School Email</label>
+          <input id="registerEmail" name="email" type="email" placeholder="name@student.babcock.edu.ng" required>
+          <small class="error-message"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="department">Department</label>
+          <select id="department" name="department" required>
+            <option value="">Select department</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Software Engineering">Software Engineering</option>
+          </select>
+          <small class="error-message"></small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" required>
+            <small class="error-message"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input id="confirmPassword" name="confirmPassword" type="password" required>
+            <small class="error-message"></small>
+          </div>
+        </div>
+
+        <button class="primary-button full-button" type="submit">Create Account</button>
+        <p class="form-note">Registration is limited to 100 Level Computer Science and Software Engineering students.</p>
+      </form>
+    </section>
+  </main>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>

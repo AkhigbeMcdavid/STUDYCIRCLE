@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Groups | StudyCircle</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">StudyCircle</a>
+      <button class="menu-toggle" type="button" aria-label="Open menu">Menu</button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="browse.html">Browse Groups</a>
+        <a href="login.html">Login</a>
+        <a class="nav-button" href="register.html">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <p class="eyebrow">Computer Science and Software Engineering</p>
+      <h1>Browse Study Groups</h1>
+      <p>Search the approved 100 Level course list and join a group through its WhatsApp invite link.</p>
+    </section>
+
+    <section class="search-panel">
+      <label for="courseSearch">Search by course code or title</label>
+      <input id="courseSearch" type="search" placeholder="Try COS101, GST111, MTH101">
+      <p id="resultCount" class="search-help">Showing all available groups.</p>
+    </section>
+
+    <section class="card-grid browse-grid" id="groupsList" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>No chat or messaging happens on this website. Group discussions continue on WhatsApp.</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
